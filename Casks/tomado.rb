@@ -1,6 +1,6 @@
 cask "tomado" do
-  version "2.1.0"
-  sha256 "07675c94b1aa5caba198594b99f44f17bfcc9875b25b41ea004117f7944da684"
+  version "2.2.0"
+  sha256 "68e6700d2986e5aee1f95d0402508711d5b1c93f38ac4fe0047bd6f2a95bb77e"
 
   url "https://github.com/SeaPants/Tomado/releases/download/v#{version}/Tomado.zip"
   name "Tomado"
