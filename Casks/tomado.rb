@@ -1,6 +1,6 @@
 cask "tomado" do
-  version "2.2.0"
-  sha256 "68e6700d2986e5aee1f95d0402508711d5b1c93f38ac4fe0047bd6f2a95bb77e"
+  version "2.3.0"
+  sha256 "d53286f66b92a086c164ac6f5122b6d34c420b214845e98cc7b5fa147fd9e71f"
 
   url "https://github.com/SeaPants/Tomado/releases/download/v#{version}/Tomado.zip"
   name "Tomado"
@@ -15,6 +15,7 @@ cask "tomado" do
   depends_on macos: :sonoma
 
   app "Tomado.app"
+  binary "#{appdir}/Tomado.app/Contents/Helpers/tomado"
 
   zap trash: [
     "~/Library/Containers/app.koike.tomado",
@@ -25,5 +26,6 @@ cask "tomado" do
     Tomado is not notarized by Apple yet, so macOS blocks its first launch.
     Open it once, then choose "Open Anyway" in
     System Settings > Privacy & Security.
+    If you use the tomado command, allow it the same way.
   EOS
 end
